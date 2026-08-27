@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Weather & Meteorological Horizon | shivam.dev</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <span class="logo-mark"><i class="fas fa-cloud-sun"></i></span>
+        <span class="brand-title">Weather<strong>App</strong></span>
+      </div>
+
+      <div class="search-wrap">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" id="search-input" placeholder="Search any city (e.g., Pune, London, New York)..." autocomplete="off">
+        <button id="search-btn" class="btn-search">Search</button>
+      </div>
+
+      <div class="header-controls">
+        <button id="geo-btn" class="btn-tool" title="Detect Current GPS Location"><i class="fas fa-location-arrow"></i></button>
+        <button id="unit-btn" class="btn-tool" title="Toggle Celsius / Fahrenheit">°C</button>
+      </div>
+    </header>
+
+    <!-- Quick Location Chips -->
+    <div class="location-tabs">
+      <span class="tabs-label">Quick View:</span>
+      <button class="loc-tab active" onclick="loadLocation('Mumbai, India', 19.0760, 72.8777)">Mumbai</button>
+      <button class="loc-tab" onclick="loadLocation('Bengaluru, India', 12.9716, 77.5946)">Bengaluru</button>
+      <button class="loc-tab" onclick="loadLocation('Pune, India', 18.5204, 73.8567)">Pune</button>
+      <button class="loc-tab" onclick="loadLocation('London, United Kingdom', 51.5074, -0.1278)">London</button>
+      <button class="loc-tab" onclick="loadLocation('New York, United States', 40.7128, -74.0060)">New York</button>
+      <button class="loc-tab" onclick="loadLocation('Tokyo, Japan', 35.6762, 139.6503)">Tokyo</button>
+    </div>
+
+    <!-- Main Workspace -->
+    <main class="weather-workspace" id="weather-workspace">
+      <!-- Injected via JavaScript -->
+    </main>
+
+    <!-- Footer -->
+        <footer class="app-footer">
+      <p>Live satellite & meteorological data powered by Open-Meteo API</p>
+      <p style="margin-top: 0.35rem; color: var(--text-secondary);">© 2026 Shivam Patil (shivam.dev). All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
