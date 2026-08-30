@@ -87,7 +87,7 @@ Then open http://localhost:8000 in your browser.
 
 - Developer: Shivam Patil
 - Designation: Aspiring Software Engineer | CSE Undergraduate
-- Portfolio: https://shivam.dev
+- Portfolio: [https://shivam.dev](https://shivampatilck-1010.github.io/portfolio-website/)
 
 ---
 
